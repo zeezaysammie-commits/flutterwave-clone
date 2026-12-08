@@ -882,7 +882,7 @@ a {
     grid-template-columns: repeat(3, 400px);
     gap: 0;
     width: max-content;
-    animation: slide 8s linear infinite;
+    /* animation: slide 8s linear infinite; */
    
 }
 
@@ -897,6 +897,28 @@ a {
     text-align: left;
     box-sizing: border-box;
 }
+.individual-cards .one:hover.individual-cards .two{
+    transform: translateX(60px);
+    z-index: 1;
+}
+.individual-cards .two{
+    margin-left: -120px;
+    transition: 1s ease;
+    transform: translateX(0);
+}
+.individual-cards .two:hover{
+    transform: translateX(100px);
+    z-index: 1;
+}
+.individual-cards .three{
+   margin-left: -280px;
+   transition: 1s ease;
+    transform: translateX(0);
+}
+.individual-cards .three:hover{
+    transform: translateX(260px);
+    z-index: 1;
+}
 
 .individual-card h3 {
     font-size: 18px;
@@ -908,14 +930,14 @@ a {
     color: #cccccc;
     line-height: 1.7;
 }
-@keyframes slide {
+/* @keyframes slide {
     0% {
         transform: translateX(0);
     }
     100%{
         transform: translateX(-50%);
     }
-}
+} */
 
 /* 
    DEVELOPERS SECTION
